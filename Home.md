@@ -29,11 +29,11 @@ BAFS is a basic multi-material unit designed for 3D printers. It serves a specif
 # How it works
 The main idea is to combine multiple extruders into a single unit.
 
-![mk8-extruders](/images/mk8-extruders.png)
+![mk8-extruders](./images/mk8-extruders.png)
 
 In order to ensure that only one extruder operates at a given time, the springs are substituted with servos. This modification enables the control of the extruders.
 
-![bafs-idea](/images/bafs.png)
+![bafs-idea](./images/bafs.png)
 
 Theoretically, any controller capable of driving servos and stepper motor driver can be used to control BAFS. This includes the printer controller itself, as long as there are enough available pins for the servos and a driver port for the stepper. Another possibility is to utilize I2C for servo control.
 
