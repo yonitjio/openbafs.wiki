@@ -44,10 +44,10 @@ Initially, BAFS was developed using pwm, but now there's option to use serial co
 
 The branch `sc` is for serial communication while `sv` is for pwm.
 
-# Disclaimer:
+# Disclaimer
 BAFS is an experimental project. It may or may not work. Use it at your own risk. I cannot be held responsible for any outcomes, whether related or unrelated to the use of information, design, codes, or any other content from this repository.
 
-# Notes:
+# Notes
 - Values in the codes are for my setup. Most likely it won't work for yours. Adjust accordingly first.
 - If you decided to use this with Klipper, you don't need the software part from this repo.
 - If you'd like to buy me a coffee or a tool or supplies for this project, or you want to read more, click here:
